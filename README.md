@@ -26,3 +26,4 @@ Estudante de 14 anos me preparando para o IF e explorando o mundo da programaç�
 
 ### 📫 Contato
 - 📧 caioleperes5@gmail.com
+- 📧 caio.emanoel.leperes@gmail.com (Prefira Este segundo)
