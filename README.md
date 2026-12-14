@@ -5,7 +5,7 @@ Estudante de 14 anos me preparando para o IF e explorando o mundo da programaç�
 ---
 
 ### 🚀 Sobre mim
-- 📚 Estudante do curso Preparatório Partiu IF já matrículado no IFPR, Campus Foz do Iguaçu.
+- 📚 Estudante do curso Preparatório Partiu IF(já matrículado no IFPR, Campus Foz do Iguaçu).
 - 💻 Aprendendo programação e tecnologia
 - 🎮 Geek: games, animes e filmes.
 
